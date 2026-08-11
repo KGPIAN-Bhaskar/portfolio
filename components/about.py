@@ -1,8 +1,7 @@
 import os
-import streamlit as st
 from data.profile_data import PROFILE_DATA
 from utils.html_render import render_html
-from utils.asset_loader import load_cached_base64, load_cached_binary
+from utils.asset_loader import load_cached_base64
 
 
 def render_about() -> None:
@@ -11,7 +10,6 @@ def render_about() -> None:
     """
     base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     img_path = os.path.join(base_dir, "assets", "profile.png")
-    pdf_path = os.path.join(base_dir, "Bhaskar_Mandal_Gen_AI_Engineer_25_july.pdf")
     
     img_mtime = os.path.getmtime(img_path) if os.path.exists(img_path) else 0.0
     img_b64 = load_cached_base64(img_path, img_mtime)
@@ -111,19 +109,4 @@ def render_about() -> None:
     """
     render_html(profile_card_html)
 
-    # Resume Download Bar
-    col1, col2 = st.columns([2, 1])
-    with col1:
-        render_html('<div class="cv-status-text">📄 Curriculum Vitae Ready for Review</div>')
-    with col2:
-        pdf_mtime = os.path.getmtime(pdf_path) if os.path.exists(pdf_path) else 0.0
-        pdf_bytes = load_cached_binary(pdf_path, pdf_mtime)
-        if pdf_bytes:
-            st.download_button(
-                label="📥 Download Resume",
-                data=pdf_bytes,
-                file_name="Bhaskar_Mandal_Gen_AI_Engineer.pdf",
-                mime="application/pdf",
-                use_container_width=True
-            )
 
