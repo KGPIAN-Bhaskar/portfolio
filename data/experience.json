@@ -1,6 +1,31 @@
 {
   "experiences": [
     {
+      "id": "exp-feynn-labs",
+      "role": "ML Developer Intern",
+      "organization": "Feynn Labs Services",
+      "period": "May 2026 – Aug 2026",
+      "type": "ML Development Internship",
+      "icon": "🤖",
+      "bullets": [
+        "Developed an ML application using Flutter & Dart: Plant Disease Detector APK file & Web Application.",
+        "Applied Machine Learning, Computer Vision, Image Classification, CNN, Deep Learning, Model Deployment, Model Integration, and Mobile Application Development to build user-facing ML solutions."
+      ],
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Computer Vision",
+        "Image Classification",
+        "CNN",
+        "Deep Learning",
+        "Model Deployment",
+        "Model Integration",
+        "Flutter",
+        "Dart",
+        "Mobile Application Development"
+      ]
+    },
+    {
       "id": "exp-iitkgp",
       "role": "Technology Research Intern",
       "organization": "IIT Kharagpur",
@@ -11,7 +36,13 @@
         "Developed optimized Python solutions for computational research, improving processing efficiency by 15% - 20%.",
         "Designed and optimized algorithms, reducing computational runtime by 20% - 35% through efficient logic."
       ],
-      "skills": ["Python", "Algorithm Optimization", "Computational Research", "Logic Design"]
+      "skills": [
+        "Python",
+        "Algorithm Optimization",
+        "Computational Research",
+        "Logic Design",
+        "Efficiency Coding"
+      ]
     },
     {
       "id": "exp-internstudio",
@@ -24,7 +55,12 @@
         "Built a Credit Card Eligibility Prediction System using Random Forest classification, achieving 97.5% prediction accuracy.",
         "Developed a Future Sales Prediction Model using Random Forest regressors, yielding 94.8% accuracy."
       ],
-      "skills": ["Machine Learning", "Random Forest", "Classification", "Regression Models"]
+      "skills": [
+        "Machine Learning",
+        "Random Forest",
+        "Classification",
+        "Regression Models"
+      ]
     },
     {
       "id": "exp-kulturehire",
@@ -37,7 +73,12 @@
         "Leveraged SQL and EDA to analyze 98K+ Gen-Z career survey records, reducing data processing time by approximately 35% through optimized SQL queries.",
         "Uncovered actionable business insights using trend analysis, correlation matrices, and interactive visualizations."
       ],
-      "skills": ["SQL", "Exploratory Data Analysis (EDA)", "Trend Analysis", "Data Visualization"]
+      "skills": [
+        "SQL",
+        "Exploratory Data Analysis (EDA)",
+        "Trend Analysis",
+        "Data Visualization"
+      ]
     }
   ]
 }
