@@ -29,8 +29,8 @@
         "Transformers",
         "Model Evaluation",
         "Feature Engineering",
-        "pytorch",
-        "Mnist",
+        "PyTorch",
+        "MNIST",
         "Vision Models"
       ]
     },
@@ -48,7 +48,7 @@
         "Power BI",
         "Pandas",
         "Seaborn",
-        "Numpy",
+        "NumPy",
         "ETL",
         "DAX"
       ]
@@ -64,12 +64,12 @@
         "Graphs",
         "Dynamic Programming",
         "Recursion",
-        "linkedlist",
+        "Linked List",
         "Heaps",
         "Python Coding",
         "OOP",
-        "Graphs",
-        "Binary Search"
+        "Binary Search",
+        "Sorting & Searching"
       ]
     }
   ]
