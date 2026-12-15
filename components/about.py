@@ -89,7 +89,7 @@ def render_about() -> None:
 
             <div class="stat-card">
                 <div class="stat-icon">{award_icon_svg}</div>
-                <div class="stat-value">7.33 / 10</div>
+                <div class="stat-value">7.91 / 10</div>
                 <div class="stat-label">M.Tech Academic CGPA</div>
             </div>
 
